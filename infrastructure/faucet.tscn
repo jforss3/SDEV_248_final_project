@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bsjoomnnv8lsx"]
+
+[ext_resource type="Script" uid="uid://dvrticq333v57" path="res://infrastructure/faucet.gd" id="1_mhnl0"]
+[ext_resource type="Texture2D" uid="uid://dvvihtt8e6x4y" path="res://assets/environment/infrastructure.png" id="1_ucl1k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mhnl0"]
+size = Vector2(135, 271)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h5hbp"]
+size = Vector2(520, 768)
+
+[node name="faucet" type="StaticBody2D" unique_id=1072098091]
+collision_mask = 14
+script = ExtResource("1_mhnl0")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=413629061]
+texture = ExtResource("1_ucl1k")
+region_enabled = true
+region_rect = Rect2(960, 245, 139, 272)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=661973940]
+position = Vector2(1.5, 0.5)
+shape = SubResource("RectangleShape2D_mhnl0")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=798912219]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=389901600]
+shape = SubResource("RectangleShape2D_h5hbp")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

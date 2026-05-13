@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://gdq06740ua05"]
+
+[ext_resource type="Script" uid="uid://wpugpsg43uy5" path="res://items/seed.gd" id="1_g2nue"]
+[ext_resource type="Texture2D" uid="uid://bhgw7xae018jm" path="res://assets/plants/seeds.png" id="1_rxqd5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g2nue"]
+radius = 183.0
+
+[node name="seed" type="Area2D" unique_id=1836253417]
+collision_layer = 16
+collision_mask = 23
+script = ExtResource("1_g2nue")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1336926880]
+texture = ExtResource("1_rxqd5")
+hframes = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2124464124]
+shape = SubResource("CircleShape2D_g2nue")
+
+[node name="Timer" type="Timer" parent="." unique_id=980123625]
+wait_time = 90.0
+autostart = true
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

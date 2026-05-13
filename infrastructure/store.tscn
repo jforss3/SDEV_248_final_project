@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://pvnkwc81nbaf"]
+
+[ext_resource type="Texture2D" uid="uid://dvvihtt8e6x4y" path="res://assets/environment/infrastructure.png" id="1_u0jsd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5r2rx"]
+size = Vector2(614, 454)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vxvpp"]
+size = Vector2(215, 143)
+
+[node name="store" type="StaticBody2D" unique_id=842122294]
+collision_mask = 15
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=804340386]
+texture = ExtResource("1_u0jsd")
+region_enabled = true
+region_rect = Rect2(102, 87, 575, 456)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1445632940]
+position = Vector2(-14, -3)
+shape = SubResource("RectangleShape2D_5r2rx")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1748892485]
+position = Vector2(163, 250)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=338975416]
+position = Vector2(-24.5, 45.5)
+shape = SubResource("RectangleShape2D_vxvpp")

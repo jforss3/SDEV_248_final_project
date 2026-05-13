@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cyhpdf0phy8an"]
+
+[ext_resource type="Texture2D" uid="uid://bcmn1wt4rog64" path="res://assets/hud/water_display.svg" id="1_2gk58"]
+[ext_resource type="Script" uid="uid://3y4exahi6im3" path="res://hud/hud.gd" id="1_w8tcp"]
+[ext_resource type="Texture2D" uid="uid://bsm6xt4cqsyy5" path="res://assets/hud/water_bar.svg" id="2_318vg"]
+[ext_resource type="Texture2D" uid="uid://dyhy11fyue3bo" path="res://assets/hud/inventory_slots.svg" id="3_318vg"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1761272892]
+script = ExtResource("1_w8tcp")
+
+[node name="water_bar" type="TextureProgressBar" parent="." unique_id=2033663521]
+offset_right = 410.0
+offset_bottom = 60.0
+max_value = 1.0
+step = 0.01
+value = 1.0
+texture_over = ExtResource("1_2gk58")
+texture_progress = ExtResource("2_318vg")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=341663405]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer" unique_id=134610780]
+layout_mode = 2
+texture = ExtResource("3_318vg")

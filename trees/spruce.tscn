@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://de0pnin50c1qb"]
+
+[ext_resource type="PackedScene" uid="uid://dau4cycc53e8r" path="res://trees/tree.tscn" id="1_qpw3p"]
+[ext_resource type="Script" uid="uid://bto7bhnld4b4q" path="res://trees/spruce.gd" id="2_5hy1v"]
+[ext_resource type="Texture2D" uid="uid://cenlyhk4g7lpn" path="res://assets/plants/spruce.png" id="2_rjea4"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5hy1v"]
+resource_local_to_scene = true
+
+[node name="spruce" unique_id=1230202903 instance=ExtResource("1_qpw3p")]
+script = ExtResource("2_5hy1v")
+
+[node name="Sprite2D" parent="." index="0" unique_id=2112454676]
+texture = ExtResource("2_rjea4")
+frame = 2
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1106298862]
+shape = SubResource("CircleShape2D_5hy1v")
+
+[node name="seed_spawn_points" type="Node" parent="." index="2" unique_id=1376905715]
+
+[node name="Marker2D" type="Marker2D" parent="seed_spawn_points" index="0" unique_id=159974761]
+position = Vector2(330, 0)
+
+[node name="Marker2D2" type="Marker2D" parent="seed_spawn_points" index="1" unique_id=495795629]
+position = Vector2(255, -230)
+
+[node name="Marker2D3" type="Marker2D" parent="seed_spawn_points" index="2" unique_id=669489941]
+position = Vector2(10, -330)
+
+[node name="Marker2D4" type="Marker2D" parent="seed_spawn_points" index="3" unique_id=1678886962]
+position = Vector2(-226, -230)
+
+[node name="Marker2D5" type="Marker2D" parent="seed_spawn_points" index="4" unique_id=1980019001]
+position = Vector2(-330, 0)
+
+[node name="Marker2D6" type="Marker2D" parent="seed_spawn_points" index="5" unique_id=146270856]
+position = Vector2(-226, 230)
+
+[node name="Marker2D7" type="Marker2D" parent="seed_spawn_points" index="6" unique_id=2022714571]
+position = Vector2(13, 330)
+
+[node name="Marker2D8" type="Marker2D" parent="seed_spawn_points" index="7" unique_id=1265061718]
+position = Vector2(255, 230)

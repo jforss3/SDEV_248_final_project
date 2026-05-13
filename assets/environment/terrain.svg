@@ -1,0 +1,4930 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="105"
+   height="215"
+   viewBox="0 0 27.781251 56.885418"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="terrain.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="px"
+     inkscape:zoom="6.198337"
+     inkscape:cx="37.994062"
+     inkscape:cy="37.590728"
+     inkscape:window-width="1512"
+     inkscape:window-height="949"
+     inkscape:window-x="0"
+     inkscape:window-y="33"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1"
+     showguides="false" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g1">
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect1"
+         width="1.1024308"
+         height="1.1024308"
+         x="0.110243"
+         y="0.11024487" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.269974"
+         id="rect2"
+         width="1.0529425"
+         height="1.0529425"
+         x="1.457903"
+         y="0.134987" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect3"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.1316835"
+         y="1.4546005" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.248563"
+         id="rect4"
+         width="1.0743535"
+         height="1.0743535"
+         x="1.447199"
+         y="1.4471999" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect5"
+         width="1.1024308"
+         height="1.1024308"
+         x="2.7560771"
+         y="0.11024487" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect6"
+         width="1.0529425"
+         height="1.0529425"
+         x="0.13498703"
+         y="2.7808208" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect7"
+         width="1.0743535"
+         height="1.0743535"
+         x="4.0930309"
+         y="0.12428296" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect8"
+         width="1.1024308"
+         height="1.1024308"
+         x="1.433159"
+         y="2.7560768" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect9"
+         width="1.0595504"
+         height="1.0595506"
+         x="2.7775156"
+         y="1.4546005" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect10"
+         width="1.0743535"
+         height="1.0743535"
+         x="2.7701151"
+         y="2.7701159" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect11"
+         width="1.0595504"
+         height="1.0595506"
+         x="4.1004333"
+         y="2.7775173" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect12"
+         width="1.0529425"
+         height="1.0529425"
+         x="4.1037369"
+         y="1.4579049" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.263366"
+         id="rect13"
+         width="1.0595504"
+         height="1.0595506"
+         x="5.4233494"
+         y="0.13168347" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.220486"
+         id="rect14"
+         width="1.1024308"
+         height="1.1024308"
+         x="5.4019089"
+         y="1.4331609" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect15"
+         width="1.0743535"
+         height="1.0743535"
+         x="5.4159489"
+         y="2.7701159" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect16"
+         width="1.0743535"
+         height="1.0743535"
+         x="1.447199"
+         y="4.0930319" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect17"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.1316835"
+         y="4.1004333" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect18"
+         width="1.0595504"
+         height="1.0595506"
+         x="2.7775156"
+         y="4.1004333" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect19"
+         width="1.0529425"
+         height="1.0529425"
+         x="4.1037369"
+         y="4.1037378" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.220486"
+         id="rect20"
+         width="1.1024308"
+         height="1.1024308"
+         x="5.4019089"
+         y="4.0789938" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect21"
+         width="1.1024308"
+         height="1.1024308"
+         x="1.433159"
+         y="5.4019108" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect22"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.1316835"
+         y="5.4233503" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect23"
+         width="1.0529425"
+         height="1.0529425"
+         x="2.7808211"
+         y="5.4266548" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect24"
+         width="1.0743535"
+         height="1.0743535"
+         x="4.0930309"
+         y="5.4159489" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect25"
+         width="1.0595504"
+         height="1.0595506"
+         x="5.4233494"
+         y="5.4233503" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.220486"
+         id="rect26"
+         width="1.1024308"
+         height="1.1024308"
+         x="6.7248268"
+         y="0.11024487" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect27"
+         width="1.0529425"
+         height="1.0529425"
+         x="8.0724878"
+         y="0.1349889" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect28"
+         width="1.0595504"
+         height="1.0595506"
+         x="6.7462673"
+         y="1.4546005" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect29"
+         width="1.0743535"
+         height="1.0743535"
+         x="8.0617838"
+         y="1.4471999" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect30"
+         width="1.1024308"
+         height="1.1024308"
+         x="9.3706617"
+         y="0.11024487" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect31"
+         width="1.0529425"
+         height="1.0529425"
+         x="6.7495708"
+         y="2.7808208" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect32"
+         width="1.0743535"
+         height="1.0743535"
+         x="10.707616"
+         y="0.12428296" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect33"
+         width="1.1024308"
+         height="1.1024308"
+         x="8.0477438"
+         y="2.7560768" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect34"
+         width="1.0595504"
+         height="1.0595506"
+         x="9.3921003"
+         y="1.4546005" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect35"
+         width="1.0743535"
+         height="1.0743535"
+         x="9.3846998"
+         y="2.7701159" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect36"
+         width="1.0595504"
+         height="1.0595506"
+         x="10.715017"
+         y="2.7775173" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect37"
+         width="1.0529425"
+         height="1.0529425"
+         x="10.718322"
+         y="1.4579049" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect38"
+         width="1.0595504"
+         height="1.0595506"
+         x="12.037934"
+         y="0.13168347" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect39"
+         width="1.1024308"
+         height="1.1024308"
+         x="12.016494"
+         y="1.4331609" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect40"
+         width="1.0743535"
+         height="1.0743535"
+         x="12.030534"
+         y="2.7701159" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect41"
+         width="1.0743535"
+         height="1.0743535"
+         x="8.0617819"
+         y="4.0930328" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect42"
+         width="1.0595504"
+         height="1.0595506"
+         x="6.7462673"
+         y="4.1004343" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect43"
+         width="1.0595504"
+         height="1.0595506"
+         x="9.3921003"
+         y="4.1004343" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect44"
+         width="1.0529425"
+         height="1.0529425"
+         x="10.718322"
+         y="4.1037378" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect45"
+         width="1.1024308"
+         height="1.1024308"
+         x="12.016494"
+         y="4.0789948" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect46"
+         width="1.1024308"
+         height="1.1024308"
+         x="6.7248268"
+         y="5.4019108" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect47"
+         width="1.0595504"
+         height="1.0595506"
+         x="8.0691843"
+         y="5.4233513" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect48"
+         width="1.0529425"
+         height="1.0529425"
+         x="9.3954058"
+         y="5.4266548" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect49"
+         width="1.0743535"
+         height="1.0743535"
+         x="10.707616"
+         y="5.4159498" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect50"
+         width="1.0595504"
+         height="1.0595506"
+         x="12.037934"
+         y="5.4233513" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.220486"
+         id="rect51"
+         width="1.1024308"
+         height="1.1024308"
+         x="8.0477438"
+         y="8.0477438" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect52"
+         width="1.0529425"
+         height="1.0529425"
+         x="8.0724878"
+         y="6.7495708" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect53"
+         width="1.0595504"
+         height="1.0595506"
+         x="6.7462673"
+         y="8.0691843" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect54"
+         width="1.0743535"
+         height="1.0743535"
+         x="6.7388649"
+         y="6.7388659" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect55"
+         width="1.1024308"
+         height="1.1024308"
+         x="9.3706617"
+         y="6.7248278" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect56"
+         width="1.0529425"
+         height="1.0529425"
+         x="6.7495708"
+         y="9.3954048" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect57"
+         width="1.0743535"
+         height="1.0743535"
+         x="12.030532"
+         y="6.7388659" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect58"
+         width="1.1024308"
+         height="1.1024308"
+         x="9.3706598"
+         y="10.693578" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect59"
+         width="1.0595504"
+         height="1.0595506"
+         x="9.3921003"
+         y="8.0691843" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect60"
+         width="1.0743535"
+         height="1.0743535"
+         x="9.3846998"
+         y="9.3846998" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect61"
+         width="1.0595504"
+         height="1.0595506"
+         x="10.715017"
+         y="9.3921013" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect62"
+         width="1.0529425"
+         height="1.0529425"
+         x="10.718322"
+         y="8.0724888" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect63"
+         width="1.0595504"
+         height="1.0595506"
+         x="10.715016"
+         y="6.7462673" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect64"
+         width="1.1024308"
+         height="1.1024308"
+         x="12.016494"
+         y="8.0477448" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect65"
+         width="1.0743535"
+         height="1.0743535"
+         x="12.030534"
+         y="9.3846998" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect66"
+         width="1.0743535"
+         height="1.0743535"
+         x="8.0617819"
+         y="10.707617" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.263366"
+         id="rect67"
+         width="1.0595504"
+         height="1.0595506"
+         x="6.7462673"
+         y="10.715018" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect68"
+         width="1.0595504"
+         height="1.0595506"
+         x="8.0691843"
+         y="9.3921013" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect69"
+         width="1.0529425"
+         height="1.0529425"
+         x="10.718322"
+         y="10.718322" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect70"
+         width="1.1024308"
+         height="1.1024308"
+         x="12.016494"
+         y="10.693579" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect71"
+         width="1.1024308"
+         height="1.1024308"
+         x="6.7248268"
+         y="12.016495" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect72"
+         width="1.0595504"
+         height="1.0595506"
+         x="8.0691843"
+         y="12.037935" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect73"
+         width="1.0529425"
+         height="1.0529425"
+         x="9.3954058"
+         y="12.041239" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect74"
+         width="1.0743535"
+         height="1.0743535"
+         x="10.707616"
+         y="12.030534" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect75"
+         width="1.0595504"
+         height="1.0595506"
+         x="12.037934"
+         y="12.037935" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.220486"
+         id="rect76"
+         width="1.1024308"
+         height="1.1024308"
+         x="0.110243"
+         y="6.7248268" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.269974"
+         id="rect77"
+         width="1.0529425"
+         height="1.0529425"
+         x="1.4579049"
+         y="6.7495708" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect78"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.1316835"
+         y="8.0691843" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect79"
+         width="1.0743535"
+         height="1.0743535"
+         x="1.447199"
+         y="8.0617828" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect80"
+         width="1.1024308"
+         height="1.1024308"
+         x="2.7560771"
+         y="6.7248278" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect81"
+         width="1.0529425"
+         height="1.0529425"
+         x="0.13498798"
+         y="9.3954048" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect82"
+         width="1.0743535"
+         height="1.0743535"
+         x="5.4159489"
+         y="6.7388659" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect83"
+         width="1.1024308"
+         height="1.1024308"
+         x="1.4331609"
+         y="9.3706608" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect84"
+         width="1.0595504"
+         height="1.0595506"
+         x="2.7775176"
+         y="8.0691843" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect85"
+         width="1.0743535"
+         height="1.0743535"
+         x="2.7701151"
+         y="9.3846998" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect86"
+         width="1.0595504"
+         height="1.0595506"
+         x="4.1004333"
+         y="9.3921013" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect87"
+         width="1.0529425"
+         height="1.0529425"
+         x="4.1037369"
+         y="8.0724888" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.263366"
+         id="rect88"
+         width="1.0595504"
+         height="1.0595506"
+         x="4.1004333"
+         y="6.7462673" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect89"
+         width="1.1024308"
+         height="1.1024308"
+         x="5.4019108"
+         y="8.0477448" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect90"
+         width="1.0743535"
+         height="1.0743535"
+         x="5.4159489"
+         y="9.3846998" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect91"
+         width="1.0743535"
+         height="1.0743535"
+         x="1.447199"
+         y="10.707617" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect92"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.1316835"
+         y="10.715018" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.263366"
+         id="rect93"
+         width="1.0595504"
+         height="1.0595506"
+         x="2.7775176"
+         y="10.715018" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect94"
+         width="1.0529425"
+         height="1.0529425"
+         x="4.1037369"
+         y="10.718322" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect95"
+         width="1.1024308"
+         height="1.1024308"
+         x="5.4019108"
+         y="10.693579" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.220486"
+         id="rect96"
+         width="1.1024308"
+         height="1.1024308"
+         x="0.11024395"
+         y="12.016495" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect97"
+         width="1.0595504"
+         height="1.0595506"
+         x="1.4546014"
+         y="12.037935" />
+      <rect
+         style="fill:#a05a2c;stroke:#a05a2c;stroke-width:0.269974"
+         id="rect98"
+         width="1.0529425"
+         height="1.0529425"
+         x="2.7808211"
+         y="12.041239" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.248563"
+         id="rect99"
+         width="1.0743535"
+         height="1.0743535"
+         x="4.0930328"
+         y="12.030534" />
+      <rect
+         style="fill:#c87137;stroke:#c87137;stroke-width:0.263366"
+         id="rect100"
+         width="1.0595504"
+         height="1.0595506"
+         x="5.4233513"
+         y="12.037935" />
+    </g>
+    <g
+       id="g3">
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect101"
+         width="1.1024308"
+         height="1.1024308"
+         x="0.11024345"
+         y="14.662327" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect102"
+         width="1.0529425"
+         height="1.0529425"
+         x="1.4579035"
+         y="14.687071" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect103"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.13168301"
+         y="16.006683" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect104"
+         width="1.0743535"
+         height="1.0743535"
+         x="1.4471985"
+         y="15.999283" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect105"
+         width="1.1024308"
+         height="1.1024308"
+         x="2.7560754"
+         y="14.662327" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect106"
+         width="1.0529425"
+         height="1.0529425"
+         x="0.13498749"
+         y="17.332905" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect107"
+         width="1.0743535"
+         height="1.0743535"
+         x="4.0930314"
+         y="14.676366" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect108"
+         width="1.1024308"
+         height="1.1024308"
+         x="1.4331595"
+         y="17.308161" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect109"
+         width="1.0595504"
+         height="1.0595506"
+         x="2.7775159"
+         y="16.006683" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect110"
+         width="1.0743535"
+         height="1.0743535"
+         x="2.7701154"
+         y="17.322199" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect111"
+         width="1.0595504"
+         height="1.0595506"
+         x="4.1004319"
+         y="17.329601" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect112"
+         width="1.0529425"
+         height="1.0529425"
+         x="4.1037374"
+         y="16.009989" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect113"
+         width="1.0595504"
+         height="1.0595506"
+         x="5.4233503"
+         y="14.683767" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect114"
+         width="1.1024308"
+         height="1.1024308"
+         x="5.4019098"
+         y="15.985244" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect115"
+         width="1.0743535"
+         height="1.0743535"
+         x="5.4159479"
+         y="17.322199" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect116"
+         width="1.0743535"
+         height="1.0743535"
+         x="1.4471985"
+         y="18.645115" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect117"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.13168301"
+         y="18.652517" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect118"
+         width="1.0595504"
+         height="1.0595506"
+         x="2.7775159"
+         y="18.652517" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect119"
+         width="1.0529425"
+         height="1.0529425"
+         x="4.1037374"
+         y="18.655821" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect120"
+         width="1.1024308"
+         height="1.1024308"
+         x="5.4019098"
+         y="18.631077" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect121"
+         width="1.1024308"
+         height="1.1024308"
+         x="1.4331595"
+         y="19.953995" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect122"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.13168301"
+         y="19.975433" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect123"
+         width="1.0529425"
+         height="1.0529425"
+         x="2.7808194"
+         y="19.978739" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect124"
+         width="1.0743535"
+         height="1.0743535"
+         x="4.0930314"
+         y="19.968033" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect125"
+         width="1.0595504"
+         height="1.0595506"
+         x="5.4233503"
+         y="19.975433" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect126"
+         width="1.1024308"
+         height="1.1024308"
+         x="6.7248259"
+         y="14.662327" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect127"
+         width="1.0529425"
+         height="1.0529425"
+         x="8.0724878"
+         y="14.687071" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect128"
+         width="1.0595504"
+         height="1.0595506"
+         x="6.7462664"
+         y="16.006683" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect129"
+         width="1.0743535"
+         height="1.0743535"
+         x="8.0617838"
+         y="15.999283" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect130"
+         width="1.1024308"
+         height="1.1024308"
+         x="9.3706617"
+         y="14.662327" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect131"
+         width="1.0529425"
+         height="1.0529425"
+         x="6.7495718"
+         y="17.332905" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect132"
+         width="1.0743535"
+         height="1.0743535"
+         x="10.707616"
+         y="14.676366" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect133"
+         width="1.1024308"
+         height="1.1024308"
+         x="8.0477438"
+         y="17.308161" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect134"
+         width="1.0595504"
+         height="1.0595506"
+         x="9.3921003"
+         y="16.006683" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect135"
+         width="1.0743535"
+         height="1.0743535"
+         x="9.3846998"
+         y="17.322199" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect136"
+         width="1.0595504"
+         height="1.0595506"
+         x="10.715018"
+         y="17.329601" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect137"
+         width="1.0529425"
+         height="1.0529425"
+         x="10.718322"
+         y="16.009989" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect138"
+         width="1.0595504"
+         height="1.0595506"
+         x="12.037934"
+         y="14.683767" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect139"
+         width="1.1024308"
+         height="1.1024308"
+         x="12.016494"
+         y="15.985244" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect140"
+         width="1.0743535"
+         height="1.0743535"
+         x="12.030534"
+         y="17.322199" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect141"
+         width="1.0743535"
+         height="1.0743535"
+         x="8.0617819"
+         y="18.645117" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect142"
+         width="1.0595504"
+         height="1.0595506"
+         x="6.7462664"
+         y="18.652517" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect143"
+         width="1.0595504"
+         height="1.0595506"
+         x="9.3921003"
+         y="18.652517" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect144"
+         width="1.0529425"
+         height="1.0529425"
+         x="10.718322"
+         y="18.655821" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect145"
+         width="1.1024308"
+         height="1.1024308"
+         x="12.016494"
+         y="18.631079" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect146"
+         width="1.1024308"
+         height="1.1024308"
+         x="6.7248278"
+         y="19.953995" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect147"
+         width="1.0595504"
+         height="1.0595506"
+         x="8.0691843"
+         y="19.975435" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect148"
+         width="1.0529425"
+         height="1.0529425"
+         x="9.3954058"
+         y="19.978739" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect149"
+         width="1.0743535"
+         height="1.0743535"
+         x="10.707616"
+         y="19.968033" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect150"
+         width="1.0595504"
+         height="1.0595506"
+         x="12.037934"
+         y="19.975435" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect151"
+         width="1.1024308"
+         height="1.1024308"
+         x="8.0477438"
+         y="22.599829" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect152"
+         width="1.0529425"
+         height="1.0529425"
+         x="8.0724878"
+         y="21.301655" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect153"
+         width="1.0595504"
+         height="1.0595506"
+         x="6.7462664"
+         y="22.621269" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect154"
+         width="1.0743535"
+         height="1.0743535"
+         x="6.7388659"
+         y="21.290949" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect155"
+         width="1.1024308"
+         height="1.1024308"
+         x="9.3706617"
+         y="21.276911" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect156"
+         width="1.0529425"
+         height="1.0529425"
+         x="6.7495718"
+         y="23.947489" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect157"
+         width="1.0743535"
+         height="1.0743535"
+         x="12.030532"
+         y="21.290949" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect158"
+         width="1.1024308"
+         height="1.1024308"
+         x="9.3706598"
+         y="25.245663" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect159"
+         width="1.0595504"
+         height="1.0595506"
+         x="9.3921003"
+         y="22.621269" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect160"
+         width="1.0743535"
+         height="1.0743535"
+         x="9.3846998"
+         y="23.936785" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect161"
+         width="1.0595504"
+         height="1.0595506"
+         x="10.715018"
+         y="23.944185" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect162"
+         width="1.0529425"
+         height="1.0529425"
+         x="10.718322"
+         y="22.624573" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect163"
+         width="1.0595504"
+         height="1.0595506"
+         x="10.715016"
+         y="21.298351" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect164"
+         width="1.1024308"
+         height="1.1024308"
+         x="12.016494"
+         y="22.599829" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect165"
+         width="1.0743535"
+         height="1.0743535"
+         x="12.030534"
+         y="23.936785" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect166"
+         width="1.0743535"
+         height="1.0743535"
+         x="8.0617819"
+         y="25.259701" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect167"
+         width="1.0595504"
+         height="1.0595506"
+         x="6.7462664"
+         y="25.267103" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect168"
+         width="1.0595504"
+         height="1.0595506"
+         x="8.0691843"
+         y="23.944185" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.269974"
+         id="rect169"
+         width="1.0529425"
+         height="1.0529425"
+         x="10.718322"
+         y="25.270407" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect170"
+         width="1.1024308"
+         height="1.1024308"
+         x="12.016494"
+         y="25.245663" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect171"
+         width="1.1024308"
+         height="1.1024308"
+         x="6.7248278"
+         y="26.568579" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect172"
+         width="1.0595504"
+         height="1.0595506"
+         x="8.0691843"
+         y="26.590019" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect173"
+         width="1.0529425"
+         height="1.0529425"
+         x="9.3954058"
+         y="26.593323" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect174"
+         width="1.0743535"
+         height="1.0743535"
+         x="10.707616"
+         y="26.582619" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect175"
+         width="1.0595504"
+         height="1.0595506"
+         x="12.037934"
+         y="26.590019" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect176"
+         width="1.1024308"
+         height="1.1024308"
+         x="0.11024345"
+         y="21.276911" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect177"
+         width="1.0529425"
+         height="1.0529425"
+         x="1.4579054"
+         y="21.301655" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect178"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.13168396"
+         y="22.621269" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect179"
+         width="1.0743535"
+         height="1.0743535"
+         x="1.4471995"
+         y="22.613867" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect180"
+         width="1.1024308"
+         height="1.1024308"
+         x="2.7560773"
+         y="21.276911" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect181"
+         width="1.0529425"
+         height="1.0529425"
+         x="0.13498749"
+         y="23.947489" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect182"
+         width="1.0743535"
+         height="1.0743535"
+         x="5.4159479"
+         y="21.290949" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect183"
+         width="1.1024308"
+         height="1.1024308"
+         x="1.4331604"
+         y="23.922745" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect184"
+         width="1.0595504"
+         height="1.0595506"
+         x="2.7775178"
+         y="22.621269" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect185"
+         width="1.0743535"
+         height="1.0743535"
+         x="2.7701154"
+         y="23.936785" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect186"
+         width="1.0595504"
+         height="1.0595506"
+         x="4.1004338"
+         y="23.944185" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect187"
+         width="1.0529425"
+         height="1.0529425"
+         x="4.1037374"
+         y="22.624573" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect188"
+         width="1.0595504"
+         height="1.0595506"
+         x="4.1004319"
+         y="21.298351" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect189"
+         width="1.1024308"
+         height="1.1024308"
+         x="5.4019098"
+         y="22.599829" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect190"
+         width="1.0743535"
+         height="1.0743535"
+         x="5.4159498"
+         y="23.936785" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect191"
+         width="1.0743535"
+         height="1.0743535"
+         x="1.4471985"
+         y="25.259701" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect192"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.13168396"
+         y="25.267103" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect193"
+         width="1.0595504"
+         height="1.0595506"
+         x="2.7775178"
+         y="25.267103" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect194"
+         width="1.0529425"
+         height="1.0529425"
+         x="4.1037374"
+         y="25.270407" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect195"
+         width="1.1024308"
+         height="1.1024308"
+         x="5.4019098"
+         y="25.245663" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect196"
+         width="1.1024308"
+         height="1.1024308"
+         x="0.11024345"
+         y="26.568579" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect197"
+         width="1.0595504"
+         height="1.0595506"
+         x="1.4546019"
+         y="26.590019" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect198"
+         width="1.0529425"
+         height="1.0529425"
+         x="2.7808213"
+         y="26.593323" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect199"
+         width="1.0743535"
+         height="1.0743535"
+         x="4.0930314"
+         y="26.582619" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect200"
+         width="1.0595504"
+         height="1.0595506"
+         x="5.4233503"
+         y="26.590019" />
+    </g>
+    <g
+       id="g4">
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect201"
+         width="1.1024308"
+         height="1.1024308"
+         x="14.662327"
+         y="14.662327" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect202"
+         width="1.0529425"
+         height="1.0529425"
+         x="16.009987"
+         y="14.687071" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect203"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683766"
+         y="16.006683" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect204"
+         width="1.0743535"
+         height="1.0743535"
+         x="15.999282"
+         y="15.999282" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect205"
+         width="1.1024308"
+         height="1.1024308"
+         x="17.308159"
+         y="14.662327" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect206"
+         width="1.0529425"
+         height="1.0529425"
+         x="14.687071"
+         y="17.332905" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect207"
+         width="1.0743535"
+         height="1.0743535"
+         x="18.645115"
+         y="14.676365" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect208"
+         width="1.1024308"
+         height="1.1024308"
+         x="15.985243"
+         y="17.308161" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect209"
+         width="1.0595504"
+         height="1.0595506"
+         x="17.329599"
+         y="16.006683" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect210"
+         width="1.0743535"
+         height="1.0743535"
+         x="17.322199"
+         y="17.322199" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect211"
+         width="1.0595504"
+         height="1.0595506"
+         x="18.652515"
+         y="17.329599" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect212"
+         width="1.0529425"
+         height="1.0529425"
+         x="18.655821"
+         y="16.009987" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect213"
+         width="1.0595504"
+         height="1.0595506"
+         x="19.975433"
+         y="14.683766" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect214"
+         width="1.1024308"
+         height="1.1024308"
+         x="19.953993"
+         y="15.985243" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect215"
+         width="1.0743535"
+         height="1.0743535"
+         x="19.968031"
+         y="17.322199" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect216"
+         width="1.0743535"
+         height="1.0743535"
+         x="15.999282"
+         y="18.645115" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect217"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683766"
+         y="18.652517" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect218"
+         width="1.0595504"
+         height="1.0595506"
+         x="17.329599"
+         y="18.652517" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect219"
+         width="1.0529425"
+         height="1.0529425"
+         x="18.655821"
+         y="18.655821" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect220"
+         width="1.1024308"
+         height="1.1024308"
+         x="19.953993"
+         y="18.631077" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect221"
+         width="1.1024308"
+         height="1.1024308"
+         x="15.985243"
+         y="19.953993" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect222"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683766"
+         y="19.975433" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect223"
+         width="1.0529425"
+         height="1.0529425"
+         x="17.332903"
+         y="19.978737" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect224"
+         width="1.0743535"
+         height="1.0743535"
+         x="18.645115"
+         y="19.968033" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect225"
+         width="1.0595504"
+         height="1.0595506"
+         x="19.975433"
+         y="19.975433" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect226"
+         width="1.1024308"
+         height="1.1024308"
+         x="21.276909"
+         y="14.662327" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect227"
+         width="1.0529425"
+         height="1.0529425"
+         x="22.624571"
+         y="14.687071" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect228"
+         width="1.0595504"
+         height="1.0595506"
+         x="21.298349"
+         y="16.006683" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect229"
+         width="1.0743535"
+         height="1.0743535"
+         x="22.613867"
+         y="15.999282" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect230"
+         width="1.1024308"
+         height="1.1024308"
+         x="23.922745"
+         y="14.662327" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect231"
+         width="1.0529425"
+         height="1.0529425"
+         x="21.301655"
+         y="17.332905" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect232"
+         width="1.0743535"
+         height="1.0743535"
+         x="25.259699"
+         y="14.676365" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect233"
+         width="1.1024308"
+         height="1.1024308"
+         x="22.599827"
+         y="17.308161" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect234"
+         width="1.0595504"
+         height="1.0595506"
+         x="23.944183"
+         y="16.006683" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect235"
+         width="1.0743535"
+         height="1.0743535"
+         x="23.936783"
+         y="17.322199" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect236"
+         width="1.0595504"
+         height="1.0595506"
+         x="25.267101"
+         y="17.329599" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect237"
+         width="1.0529425"
+         height="1.0529425"
+         x="25.270405"
+         y="16.009989" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect238"
+         width="1.0595504"
+         height="1.0595506"
+         x="26.590017"
+         y="14.683766" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect239"
+         width="1.1024308"
+         height="1.1024308"
+         x="26.568577"
+         y="15.985244" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect240"
+         width="1.0743535"
+         height="1.0743535"
+         x="26.582617"
+         y="17.322199" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect241"
+         width="1.0743535"
+         height="1.0743535"
+         x="22.613865"
+         y="18.645115" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect242"
+         width="1.0595504"
+         height="1.0595506"
+         x="21.298349"
+         y="18.652517" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect243"
+         width="1.0595504"
+         height="1.0595506"
+         x="23.944183"
+         y="18.652517" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect244"
+         width="1.0529425"
+         height="1.0529425"
+         x="25.270405"
+         y="18.655821" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect245"
+         width="1.1024308"
+         height="1.1024308"
+         x="26.568577"
+         y="18.631077" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect246"
+         width="1.1024308"
+         height="1.1024308"
+         x="21.276911"
+         y="19.953995" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect247"
+         width="1.0595504"
+         height="1.0595506"
+         x="22.621267"
+         y="19.975433" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect248"
+         width="1.0529425"
+         height="1.0529425"
+         x="23.947489"
+         y="19.978739" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect249"
+         width="1.0743535"
+         height="1.0743535"
+         x="25.259699"
+         y="19.968033" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect250"
+         width="1.0595504"
+         height="1.0595506"
+         x="26.590017"
+         y="19.975433" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect251"
+         width="1.1024308"
+         height="1.1024308"
+         x="22.599827"
+         y="22.599827" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect252"
+         width="1.0529425"
+         height="1.0529425"
+         x="22.624571"
+         y="21.301655" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect253"
+         width="1.0595504"
+         height="1.0595506"
+         x="21.298349"
+         y="22.621267" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect254"
+         width="1.0743535"
+         height="1.0743535"
+         x="21.290949"
+         y="21.290949" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect255"
+         width="1.1024308"
+         height="1.1024308"
+         x="23.922745"
+         y="21.276911" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect256"
+         width="1.0529425"
+         height="1.0529425"
+         x="21.301655"
+         y="23.947489" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect257"
+         width="1.0743535"
+         height="1.0743535"
+         x="26.582615"
+         y="21.290949" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect258"
+         width="1.1024308"
+         height="1.1024308"
+         x="23.922743"
+         y="25.245661" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect259"
+         width="1.0595504"
+         height="1.0595506"
+         x="23.944183"
+         y="22.621267" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect260"
+         width="1.0743535"
+         height="1.0743535"
+         x="23.936783"
+         y="23.936783" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect261"
+         width="1.0595504"
+         height="1.0595506"
+         x="25.267101"
+         y="23.944185" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect262"
+         width="1.0529425"
+         height="1.0529425"
+         x="25.270405"
+         y="22.624573" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect263"
+         width="1.0595504"
+         height="1.0595506"
+         x="25.267099"
+         y="21.298349" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect264"
+         width="1.1024308"
+         height="1.1024308"
+         x="26.568577"
+         y="22.599829" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect265"
+         width="1.0743535"
+         height="1.0743535"
+         x="26.582617"
+         y="23.936783" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect266"
+         width="1.0743535"
+         height="1.0743535"
+         x="22.613865"
+         y="25.259701" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect267"
+         width="1.0595504"
+         height="1.0595506"
+         x="21.298349"
+         y="25.267101" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect268"
+         width="1.0595504"
+         height="1.0595506"
+         x="22.621267"
+         y="23.944185" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.269974"
+         id="rect269"
+         width="1.0529425"
+         height="1.0529425"
+         x="25.270405"
+         y="25.270405" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect270"
+         width="1.1024308"
+         height="1.1024308"
+         x="26.568577"
+         y="25.245663" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect271"
+         width="1.1024308"
+         height="1.1024308"
+         x="21.276911"
+         y="26.568579" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect272"
+         width="1.0595504"
+         height="1.0595506"
+         x="22.621267"
+         y="26.590019" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect273"
+         width="1.0529425"
+         height="1.0529425"
+         x="23.947489"
+         y="26.593323" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect274"
+         width="1.0743535"
+         height="1.0743535"
+         x="25.259699"
+         y="26.582617" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect275"
+         width="1.0595504"
+         height="1.0595506"
+         x="26.590017"
+         y="26.590019" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect276"
+         width="1.1024308"
+         height="1.1024308"
+         x="14.662327"
+         y="21.276911" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect277"
+         width="1.0529425"
+         height="1.0529425"
+         x="16.009991"
+         y="21.301655" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect278"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683767"
+         y="22.621267" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect279"
+         width="1.0743535"
+         height="1.0743535"
+         x="15.999283"
+         y="22.613867" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect280"
+         width="1.1024308"
+         height="1.1024308"
+         x="17.308161"
+         y="21.276911" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect281"
+         width="1.0529425"
+         height="1.0529425"
+         x="14.687071"
+         y="23.947489" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect282"
+         width="1.0743535"
+         height="1.0743535"
+         x="19.968031"
+         y="21.290949" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect283"
+         width="1.1024308"
+         height="1.1024308"
+         x="15.985245"
+         y="23.922745" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect284"
+         width="1.0595504"
+         height="1.0595506"
+         x="17.329601"
+         y="22.621267" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect285"
+         width="1.0743535"
+         height="1.0743535"
+         x="17.322199"
+         y="23.936783" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect286"
+         width="1.0595504"
+         height="1.0595506"
+         x="18.652517"
+         y="23.944185" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect287"
+         width="1.0529425"
+         height="1.0529425"
+         x="18.655821"
+         y="22.624573" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect288"
+         width="1.0595504"
+         height="1.0595506"
+         x="18.652515"
+         y="21.298351" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect289"
+         width="1.1024308"
+         height="1.1024308"
+         x="19.953993"
+         y="22.599829" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect290"
+         width="1.0743535"
+         height="1.0743535"
+         x="19.968033"
+         y="23.936783" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect291"
+         width="1.0743535"
+         height="1.0743535"
+         x="15.999282"
+         y="25.259701" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect292"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683767"
+         y="25.267101" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect293"
+         width="1.0595504"
+         height="1.0595506"
+         x="17.329601"
+         y="25.267101" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect294"
+         width="1.0529425"
+         height="1.0529425"
+         x="18.655821"
+         y="25.270405" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect295"
+         width="1.1024308"
+         height="1.1024308"
+         x="19.953993"
+         y="25.245663" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect296"
+         width="1.1024308"
+         height="1.1024308"
+         x="14.662327"
+         y="26.568579" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect297"
+         width="1.0595504"
+         height="1.0595506"
+         x="16.006685"
+         y="26.590019" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect298"
+         width="1.0529425"
+         height="1.0529425"
+         x="17.332905"
+         y="26.593323" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect299"
+         width="1.0743535"
+         height="1.0743535"
+         x="18.645115"
+         y="26.582617" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect300"
+         width="1.0595504"
+         height="1.0595506"
+         x="19.975433"
+         y="26.590019" />
+    </g>
+    <g
+       id="g5">
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect301"
+         width="1.1024308"
+         height="1.1024308"
+         x="0.110243"
+         y="29.214413" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect302"
+         width="1.0529425"
+         height="1.0529425"
+         x="1.457904"
+         y="29.239157" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect303"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.1316835"
+         y="30.558769" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect304"
+         width="1.0743535"
+         height="1.0743535"
+         x="1.4471999"
+         y="30.551367" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect305"
+         width="1.1024308"
+         height="1.1024308"
+         x="2.7560761"
+         y="29.214413" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect306"
+         width="1.0529425"
+         height="1.0529425"
+         x="0.13498893"
+         y="31.884991" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect307"
+         width="1.0743535"
+         height="1.0743535"
+         x="4.0930319"
+         y="29.228451" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect308"
+         width="1.1024308"
+         height="1.1024308"
+         x="1.4331599"
+         y="31.860247" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect309"
+         width="1.0595504"
+         height="1.0595506"
+         x="2.7775166"
+         y="30.558769" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect310"
+         width="1.0743535"
+         height="1.0743535"
+         x="2.7701161"
+         y="31.874285" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect311"
+         width="1.0595504"
+         height="1.0595506"
+         x="4.1004324"
+         y="31.881685" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect312"
+         width="1.0529425"
+         height="1.0529425"
+         x="4.1037378"
+         y="30.562073" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect313"
+         width="1.0595504"
+         height="1.0595506"
+         x="5.4233503"
+         y="29.235851" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect314"
+         width="1.1024308"
+         height="1.1024308"
+         x="5.4019098"
+         y="30.537329" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect315"
+         width="1.0743535"
+         height="1.0743535"
+         x="5.4159479"
+         y="31.874285" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect316"
+         width="1.0743535"
+         height="1.0743535"
+         x="1.4471999"
+         y="33.197201" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect317"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.1316835"
+         y="33.204601" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect318"
+         width="1.0595504"
+         height="1.0595506"
+         x="2.7775166"
+         y="33.204601" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect319"
+         width="1.0529425"
+         height="1.0529425"
+         x="4.1037378"
+         y="33.207905" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect320"
+         width="1.1024308"
+         height="1.1024308"
+         x="5.4019098"
+         y="33.183163" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect321"
+         width="1.1024308"
+         height="1.1024308"
+         x="1.4331599"
+         y="34.506077" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect322"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.1316835"
+         y="34.527519" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect323"
+         width="1.0529425"
+         height="1.0529425"
+         x="2.7808201"
+         y="34.530823" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect324"
+         width="1.0743535"
+         height="1.0743535"
+         x="4.0930319"
+         y="34.520119" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect325"
+         width="1.0595504"
+         height="1.0595506"
+         x="5.4233503"
+         y="34.527519" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect326"
+         width="1.1024308"
+         height="1.1024308"
+         x="6.7248259"
+         y="29.214413" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect327"
+         width="1.0529425"
+         height="1.0529425"
+         x="8.0724878"
+         y="29.239157" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect328"
+         width="1.0595504"
+         height="1.0595506"
+         x="6.7462664"
+         y="30.558769" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect329"
+         width="1.0743535"
+         height="1.0743535"
+         x="8.0617838"
+         y="30.551367" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect330"
+         width="1.1024308"
+         height="1.1024308"
+         x="9.3706617"
+         y="29.214413" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect331"
+         width="1.0529425"
+         height="1.0529425"
+         x="6.7495718"
+         y="31.884991" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect332"
+         width="1.0743535"
+         height="1.0743535"
+         x="10.707616"
+         y="29.228451" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect333"
+         width="1.1024308"
+         height="1.1024308"
+         x="8.0477438"
+         y="31.860247" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect334"
+         width="1.0595504"
+         height="1.0595506"
+         x="9.3921003"
+         y="30.558769" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect335"
+         width="1.0743535"
+         height="1.0743535"
+         x="9.3846998"
+         y="31.874285" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect336"
+         width="1.0595504"
+         height="1.0595506"
+         x="10.715018"
+         y="31.881685" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect337"
+         width="1.0529425"
+         height="1.0529425"
+         x="10.718322"
+         y="30.562075" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect338"
+         width="1.0595504"
+         height="1.0595506"
+         x="12.037934"
+         y="29.235851" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect339"
+         width="1.1024308"
+         height="1.1024308"
+         x="12.016494"
+         y="30.537329" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect340"
+         width="1.0743535"
+         height="1.0743535"
+         x="12.030534"
+         y="31.874285" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect341"
+         width="1.0743535"
+         height="1.0743535"
+         x="8.0617819"
+         y="33.197201" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect342"
+         width="1.0595504"
+         height="1.0595506"
+         x="6.7462664"
+         y="33.204601" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect343"
+         width="1.0595504"
+         height="1.0595506"
+         x="9.3921003"
+         y="33.204601" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect344"
+         width="1.0529425"
+         height="1.0529425"
+         x="10.718322"
+         y="33.207905" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect345"
+         width="1.1024308"
+         height="1.1024308"
+         x="12.016494"
+         y="33.183163" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect346"
+         width="1.1024308"
+         height="1.1024308"
+         x="6.7248278"
+         y="34.506081" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect347"
+         width="1.0595504"
+         height="1.0595506"
+         x="8.0691843"
+         y="34.527519" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect348"
+         width="1.0529425"
+         height="1.0529425"
+         x="9.3954058"
+         y="34.530823" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect349"
+         width="1.0743535"
+         height="1.0743535"
+         x="10.707616"
+         y="34.520119" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect350"
+         width="1.0595504"
+         height="1.0595506"
+         x="12.037934"
+         y="34.527519" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect351"
+         width="1.1024308"
+         height="1.1024308"
+         x="8.0477438"
+         y="37.151913" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect352"
+         width="1.0529425"
+         height="1.0529425"
+         x="8.0724878"
+         y="35.853741" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect353"
+         width="1.0595504"
+         height="1.0595506"
+         x="6.7462664"
+         y="37.173351" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect354"
+         width="1.0743535"
+         height="1.0743535"
+         x="6.7388659"
+         y="35.843033" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect355"
+         width="1.1024308"
+         height="1.1024308"
+         x="9.3706617"
+         y="35.828995" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect356"
+         width="1.0529425"
+         height="1.0529425"
+         x="6.7495718"
+         y="38.499573" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect357"
+         width="1.0743535"
+         height="1.0743535"
+         x="12.030532"
+         y="35.843033" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect358"
+         width="1.1024308"
+         height="1.1024308"
+         x="9.3706598"
+         y="39.797745" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect359"
+         width="1.0595504"
+         height="1.0595506"
+         x="9.3921003"
+         y="37.173351" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect360"
+         width="1.0743535"
+         height="1.0743535"
+         x="9.3846998"
+         y="38.488869" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect361"
+         width="1.0595504"
+         height="1.0595506"
+         x="10.715018"
+         y="38.496269" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect362"
+         width="1.0529425"
+         height="1.0529425"
+         x="10.718322"
+         y="37.176659" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect363"
+         width="1.0595504"
+         height="1.0595506"
+         x="10.715016"
+         y="35.850433" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect364"
+         width="1.1024308"
+         height="1.1024308"
+         x="12.016494"
+         y="37.151913" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect365"
+         width="1.0743535"
+         height="1.0743535"
+         x="12.030534"
+         y="38.488869" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect366"
+         width="1.0743535"
+         height="1.0743535"
+         x="8.0617819"
+         y="39.811787" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect367"
+         width="1.0595504"
+         height="1.0595506"
+         x="6.7462664"
+         y="39.819187" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect368"
+         width="1.0595504"
+         height="1.0595506"
+         x="8.0691843"
+         y="38.496269" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.269974"
+         id="rect369"
+         width="1.0529425"
+         height="1.0529425"
+         x="10.718322"
+         y="39.822491" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect370"
+         width="1.1024308"
+         height="1.1024308"
+         x="12.016494"
+         y="39.797749" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect371"
+         width="1.1024308"
+         height="1.1024308"
+         x="6.7248278"
+         y="41.120663" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect372"
+         width="1.0595504"
+         height="1.0595506"
+         x="8.0691843"
+         y="41.142105" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect373"
+         width="1.0529425"
+         height="1.0529425"
+         x="9.3954058"
+         y="41.145409" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect374"
+         width="1.0743535"
+         height="1.0743535"
+         x="10.707616"
+         y="41.134701" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect375"
+         width="1.0595504"
+         height="1.0595506"
+         x="12.037934"
+         y="41.142105" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect376"
+         width="1.1024308"
+         height="1.1024308"
+         x="0.110243"
+         y="35.828995" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect377"
+         width="1.0529425"
+         height="1.0529425"
+         x="1.4579078"
+         y="35.853741" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect378"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.13168445"
+         y="37.173351" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect379"
+         width="1.0743535"
+         height="1.0743535"
+         x="1.4471999"
+         y="37.165951" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect380"
+         width="1.1024308"
+         height="1.1024308"
+         x="2.756078"
+         y="35.828995" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect381"
+         width="1.0529425"
+         height="1.0529425"
+         x="0.13498893"
+         y="38.499573" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect382"
+         width="1.0743535"
+         height="1.0743535"
+         x="5.4159479"
+         y="35.843033" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect383"
+         width="1.1024308"
+         height="1.1024308"
+         x="1.4331619"
+         y="38.474831" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect384"
+         width="1.0595504"
+         height="1.0595506"
+         x="2.7775185"
+         y="37.173351" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect385"
+         width="1.0743535"
+         height="1.0743535"
+         x="2.7701161"
+         y="38.488869" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect386"
+         width="1.0595504"
+         height="1.0595506"
+         x="4.1004343"
+         y="38.496269" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect387"
+         width="1.0529425"
+         height="1.0529425"
+         x="4.1037378"
+         y="37.176659" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect388"
+         width="1.0595504"
+         height="1.0595506"
+         x="4.1004324"
+         y="35.850437" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect389"
+         width="1.1024308"
+         height="1.1024308"
+         x="5.4019098"
+         y="37.151913" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect390"
+         width="1.0743535"
+         height="1.0743535"
+         x="5.4159498"
+         y="38.488869" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect391"
+         width="1.0743535"
+         height="1.0743535"
+         x="1.4471999"
+         y="39.811787" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect392"
+         width="1.0595504"
+         height="1.0595506"
+         x="0.13168445"
+         y="39.819187" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect393"
+         width="1.0595504"
+         height="1.0595506"
+         x="2.7775185"
+         y="39.819187" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect394"
+         width="1.0529425"
+         height="1.0529425"
+         x="4.1037378"
+         y="39.822491" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect395"
+         width="1.1024308"
+         height="1.1024308"
+         x="5.4019098"
+         y="39.797749" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect396"
+         width="1.1024308"
+         height="1.1024308"
+         x="0.110243"
+         y="41.120663" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect397"
+         width="1.0595504"
+         height="1.0595506"
+         x="1.4546024"
+         y="41.142105" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect398"
+         width="1.0529425"
+         height="1.0529425"
+         x="2.780822"
+         y="41.145409" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect399"
+         width="1.0743535"
+         height="1.0743535"
+         x="4.0930319"
+         y="41.134701" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect400"
+         width="1.0595504"
+         height="1.0595506"
+         x="5.4233503"
+         y="41.142105" />
+    </g>
+    <g
+       id="g2">
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect401"
+         width="1.1024308"
+         height="1.1024308"
+         x="14.662327"
+         y="0.11024294" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect402"
+         width="1.0529425"
+         height="1.0529425"
+         x="16.009987"
+         y="0.13498688" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect403"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683766"
+         y="1.4545997" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect404"
+         width="1.0743535"
+         height="1.0743535"
+         x="15.999282"
+         y="1.4471985" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect405"
+         width="1.1024308"
+         height="1.1024308"
+         x="17.308161"
+         y="0.110243" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect406"
+         width="1.0529425"
+         height="1.0529425"
+         x="14.687071"
+         y="2.7808204" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect407"
+         width="1.0743535"
+         height="1.0743535"
+         x="18.645115"
+         y="0.1242815" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect408"
+         width="1.1024308"
+         height="1.1024308"
+         x="15.985244"
+         y="2.7560763" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect409"
+         width="1.0595504"
+         height="1.0595506"
+         x="17.329599"
+         y="1.4545997" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect410"
+         width="1.0743535"
+         height="1.0743535"
+         x="17.322199"
+         y="2.7701149" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect411"
+         width="1.0595504"
+         height="1.0595506"
+         x="18.652517"
+         y="2.7775164" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect412"
+         width="1.0529425"
+         height="1.0529425"
+         x="18.655821"
+         y="1.4579037" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect413"
+         width="1.0595504"
+         height="1.0595506"
+         x="19.975433"
+         y="0.13168301" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect414"
+         width="1.1024308"
+         height="1.1024308"
+         x="19.953993"
+         y="1.4331597" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect415"
+         width="1.0743535"
+         height="1.0743535"
+         x="19.968033"
+         y="2.7701149" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect416"
+         width="1.0743535"
+         height="1.0743535"
+         x="15.999282"
+         y="4.0930314" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect417"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683766"
+         y="4.1004329" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect418"
+         width="1.0595504"
+         height="1.0595506"
+         x="17.329599"
+         y="4.1004329" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect419"
+         width="1.0529425"
+         height="1.0529425"
+         x="18.655821"
+         y="4.1037369" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect420"
+         width="1.1024308"
+         height="1.1024308"
+         x="19.953993"
+         y="4.0789933" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect421"
+         width="1.1024308"
+         height="1.1024308"
+         x="15.985244"
+         y="5.4019098" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect422"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683766"
+         y="5.4233499" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect423"
+         width="1.0529425"
+         height="1.0529425"
+         x="17.332905"
+         y="5.4266539" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect424"
+         width="1.0743535"
+         height="1.0743535"
+         x="18.645115"
+         y="5.4159484" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect425"
+         width="1.0595504"
+         height="1.0595506"
+         x="19.975433"
+         y="5.4233499" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect426"
+         width="1.1024308"
+         height="1.1024308"
+         x="21.276911"
+         y="0.11024305" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect427"
+         width="1.0529425"
+         height="1.0529425"
+         x="22.624571"
+         y="0.134987" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect428"
+         width="1.0595504"
+         height="1.0595506"
+         x="21.298351"
+         y="1.4545999" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect429"
+         width="1.0743535"
+         height="1.0743535"
+         x="22.613867"
+         y="1.4471986" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect430"
+         width="1.1024308"
+         height="1.1024308"
+         x="23.922745"
+         y="0.11024311" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect431"
+         width="1.0529425"
+         height="1.0529425"
+         x="21.301655"
+         y="2.7808204" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect432"
+         width="1.0743535"
+         height="1.0743535"
+         x="25.259699"
+         y="0.12428162" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect433"
+         width="1.1024308"
+         height="1.1024308"
+         x="22.599827"
+         y="2.7560763" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect434"
+         width="1.0595504"
+         height="1.0595506"
+         x="23.944183"
+         y="1.4545999" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect435"
+         width="1.0743535"
+         height="1.0743535"
+         x="23.936783"
+         y="2.7701149" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect436"
+         width="1.0595504"
+         height="1.0595506"
+         x="25.267101"
+         y="2.7775164" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect437"
+         width="1.0529425"
+         height="1.0529425"
+         x="25.270405"
+         y="1.4579039" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect438"
+         width="1.0595504"
+         height="1.0595506"
+         x="26.590017"
+         y="0.13168313" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect439"
+         width="1.1024308"
+         height="1.1024308"
+         x="26.568577"
+         y="1.4331598" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect440"
+         width="1.0743535"
+         height="1.0743535"
+         x="26.582617"
+         y="2.7701149" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect441"
+         width="1.0743535"
+         height="1.0743535"
+         x="22.613865"
+         y="4.0930319" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect442"
+         width="1.0595504"
+         height="1.0595506"
+         x="21.298351"
+         y="4.1004333" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect443"
+         width="1.0595504"
+         height="1.0595506"
+         x="23.944183"
+         y="4.1004333" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect444"
+         width="1.0529425"
+         height="1.0529425"
+         x="25.270405"
+         y="4.1037374" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect445"
+         width="1.1024308"
+         height="1.1024308"
+         x="26.568577"
+         y="4.0789938" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect446"
+         width="1.1024308"
+         height="1.1024308"
+         x="21.276911"
+         y="5.4019103" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect447"
+         width="1.0595504"
+         height="1.0595506"
+         x="22.621267"
+         y="5.4233503" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect448"
+         width="1.0529425"
+         height="1.0529425"
+         x="23.947489"
+         y="5.4266543" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect449"
+         width="1.0743535"
+         height="1.0743535"
+         x="25.259699"
+         y="5.4159489" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect450"
+         width="1.0595504"
+         height="1.0595506"
+         x="26.590017"
+         y="5.4233503" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect451"
+         width="1.1024308"
+         height="1.1024308"
+         x="22.599827"
+         y="8.0477428" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect452"
+         width="1.0529425"
+         height="1.0529425"
+         x="22.624571"
+         y="6.7495704" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect453"
+         width="1.0595504"
+         height="1.0595506"
+         x="21.298351"
+         y="8.0691833" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect454"
+         width="1.0743535"
+         height="1.0743535"
+         x="21.290949"
+         y="6.7388649" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect455"
+         width="1.1024308"
+         height="1.1024308"
+         x="23.922745"
+         y="6.7248268" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect456"
+         width="1.0529425"
+         height="1.0529425"
+         x="21.301655"
+         y="9.3954039" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect457"
+         width="1.0743535"
+         height="1.0743535"
+         x="26.582615"
+         y="6.7388649" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect458"
+         width="1.1024308"
+         height="1.1024308"
+         x="23.922743"
+         y="10.693577" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect459"
+         width="1.0595504"
+         height="1.0595506"
+         x="23.944183"
+         y="8.0691833" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect460"
+         width="1.0743535"
+         height="1.0743535"
+         x="23.936783"
+         y="9.3846989" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect461"
+         width="1.0595504"
+         height="1.0595506"
+         x="25.267101"
+         y="9.3921003" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect462"
+         width="1.0529425"
+         height="1.0529425"
+         x="25.270405"
+         y="8.0724878" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect463"
+         width="1.0595504"
+         height="1.0595506"
+         x="25.267099"
+         y="6.7462664" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect464"
+         width="1.1024308"
+         height="1.1024308"
+         x="26.568577"
+         y="8.0477438" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect465"
+         width="1.0743535"
+         height="1.0743535"
+         x="26.582617"
+         y="9.3846989" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect466"
+         width="1.0743535"
+         height="1.0743535"
+         x="22.613865"
+         y="10.707616" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect467"
+         width="1.0595504"
+         height="1.0595506"
+         x="21.298351"
+         y="10.715017" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect468"
+         width="1.0595504"
+         height="1.0595506"
+         x="22.621267"
+         y="9.3921003" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect469"
+         width="1.0529425"
+         height="1.0529425"
+         x="25.270405"
+         y="10.718321" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect470"
+         width="1.1024308"
+         height="1.1024308"
+         x="26.568577"
+         y="10.693578" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect471"
+         width="1.1024308"
+         height="1.1024308"
+         x="21.276911"
+         y="12.016494" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect472"
+         width="1.0595504"
+         height="1.0595506"
+         x="22.621267"
+         y="12.037934" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect473"
+         width="1.0529425"
+         height="1.0529425"
+         x="23.947489"
+         y="12.041238" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect474"
+         width="1.0743535"
+         height="1.0743535"
+         x="25.259699"
+         y="12.030533" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect475"
+         width="1.0595504"
+         height="1.0595506"
+         x="26.590017"
+         y="12.037934" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect476"
+         width="1.1024308"
+         height="1.1024308"
+         x="14.662327"
+         y="6.7248263" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect477"
+         width="1.0529425"
+         height="1.0529425"
+         x="16.009989"
+         y="6.7495704" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect478"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683767"
+         y="8.0691833" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect479"
+         width="1.0743535"
+         height="1.0743535"
+         x="15.999283"
+         y="8.0617819" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect480"
+         width="1.1024308"
+         height="1.1024308"
+         x="17.308161"
+         y="6.7248268" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect481"
+         width="1.0529425"
+         height="1.0529425"
+         x="14.687071"
+         y="9.3954039" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect482"
+         width="1.0743535"
+         height="1.0743535"
+         x="19.968033"
+         y="6.7388649" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect483"
+         width="1.1024308"
+         height="1.1024308"
+         x="15.985244"
+         y="9.3706598" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect484"
+         width="1.0595504"
+         height="1.0595506"
+         x="17.329601"
+         y="8.0691833" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect485"
+         width="1.0743535"
+         height="1.0743535"
+         x="17.322199"
+         y="9.3846989" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect486"
+         width="1.0595504"
+         height="1.0595506"
+         x="18.652517"
+         y="9.3921003" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect487"
+         width="1.0529425"
+         height="1.0529425"
+         x="18.655821"
+         y="8.0724878" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect488"
+         width="1.0595504"
+         height="1.0595506"
+         x="18.652517"
+         y="6.7462668" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect489"
+         width="1.1024308"
+         height="1.1024308"
+         x="19.953995"
+         y="8.0477438" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect490"
+         width="1.0743535"
+         height="1.0743535"
+         x="19.968033"
+         y="9.3846989" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect491"
+         width="1.0743535"
+         height="1.0743535"
+         x="15.999282"
+         y="10.707616" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect492"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683767"
+         y="10.715017" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect493"
+         width="1.0595504"
+         height="1.0595506"
+         x="17.329601"
+         y="10.715017" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect494"
+         width="1.0529425"
+         height="1.0529425"
+         x="18.655821"
+         y="10.718321" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect495"
+         width="1.1024308"
+         height="1.1024308"
+         x="19.953995"
+         y="10.693578" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.220486"
+         id="rect496"
+         width="1.1024308"
+         height="1.1024308"
+         x="14.662327"
+         y="12.016494" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect497"
+         width="1.0595504"
+         height="1.0595506"
+         x="16.006685"
+         y="12.037934" />
+      <rect
+         style="fill:#502d16;stroke:#502d16;stroke-width:0.269974"
+         id="rect498"
+         width="1.0529425"
+         height="1.0529425"
+         x="17.332905"
+         y="12.041238" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.248563"
+         id="rect499"
+         width="1.0743535"
+         height="1.0743535"
+         x="18.645117"
+         y="12.030533" />
+      <rect
+         style="fill:#784421;stroke:#784421;stroke-width:0.263366"
+         id="rect500"
+         width="1.0595504"
+         height="1.0595506"
+         x="19.975435"
+         y="12.037934" />
+    </g>
+    <g
+       id="g657">
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect501"
+         width="1.1024308"
+         height="1.1024308"
+         x="14.662327"
+         y="29.214413" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect502"
+         width="1.0529425"
+         height="1.0529425"
+         x="16.009987"
+         y="29.239157" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect503"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683767"
+         y="30.558769" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect504"
+         width="1.0743535"
+         height="1.0743535"
+         x="15.999284"
+         y="30.551367" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect505"
+         width="1.1024308"
+         height="1.1024308"
+         x="17.308159"
+         y="29.214413" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect506"
+         width="1.0529425"
+         height="1.0529425"
+         x="14.687073"
+         y="31.884991" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect507"
+         width="1.0743535"
+         height="1.0743535"
+         x="18.645115"
+         y="29.228451" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect508"
+         width="1.1024308"
+         height="1.1024308"
+         x="15.985244"
+         y="31.860247" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.263366"
+         id="rect509"
+         width="1.0595504"
+         height="1.0595506"
+         x="17.329599"
+         y="30.558769" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect510"
+         width="1.0743535"
+         height="1.0743535"
+         x="17.322199"
+         y="31.874285" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect511"
+         width="1.0595504"
+         height="1.0595506"
+         x="18.652515"
+         y="31.881685" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect512"
+         width="1.0529425"
+         height="1.0529425"
+         x="18.655821"
+         y="30.562073" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect513"
+         width="1.0595504"
+         height="1.0595506"
+         x="19.975433"
+         y="29.235851" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect514"
+         width="1.1024308"
+         height="1.1024308"
+         x="19.953993"
+         y="30.537329" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect515"
+         width="1.0743535"
+         height="1.0743535"
+         x="19.968031"
+         y="31.874285" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect516"
+         width="1.0743535"
+         height="1.0743535"
+         x="15.999284"
+         y="33.197201" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect517"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683767"
+         y="33.204601" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect518"
+         width="1.0595504"
+         height="1.0595506"
+         x="17.329599"
+         y="33.204601" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect519"
+         width="1.0529425"
+         height="1.0529425"
+         x="18.655821"
+         y="33.207905" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect520"
+         width="1.1024308"
+         height="1.1024308"
+         x="19.953993"
+         y="33.183163" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect521"
+         width="1.1024308"
+         height="1.1024308"
+         x="15.985244"
+         y="34.506077" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.263366"
+         id="rect522"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683767"
+         y="34.527519" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.269974"
+         id="rect523"
+         width="1.0529425"
+         height="1.0529425"
+         x="17.332903"
+         y="34.530823" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect524"
+         width="1.0743535"
+         height="1.0743535"
+         x="18.645115"
+         y="34.520119" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect525"
+         width="1.0595504"
+         height="1.0595506"
+         x="19.975433"
+         y="34.527519" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect526"
+         width="1.1024308"
+         height="1.1024308"
+         x="21.276909"
+         y="29.214413" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect527"
+         width="1.0529425"
+         height="1.0529425"
+         x="22.624571"
+         y="29.239157" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect528"
+         width="1.0595504"
+         height="1.0595506"
+         x="21.298349"
+         y="30.558769" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect529"
+         width="1.0743535"
+         height="1.0743535"
+         x="22.613867"
+         y="30.551367" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect530"
+         width="1.1024308"
+         height="1.1024308"
+         x="23.922745"
+         y="29.214413" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect531"
+         width="1.0529425"
+         height="1.0529425"
+         x="21.301655"
+         y="31.884991" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect532"
+         width="1.0743535"
+         height="1.0743535"
+         x="25.259699"
+         y="29.228451" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect533"
+         width="1.1024308"
+         height="1.1024308"
+         x="22.599827"
+         y="31.860247" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect534"
+         width="1.0595504"
+         height="1.0595506"
+         x="23.944183"
+         y="30.558769" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect535"
+         width="1.0743535"
+         height="1.0743535"
+         x="23.936783"
+         y="31.874285" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect536"
+         width="1.0595504"
+         height="1.0595506"
+         x="25.267101"
+         y="31.881685" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.269974"
+         id="rect537"
+         width="1.0529425"
+         height="1.0529425"
+         x="25.270405"
+         y="30.562075" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect538"
+         width="1.0595504"
+         height="1.0595506"
+         x="26.590017"
+         y="29.235851" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect539"
+         width="1.1024308"
+         height="1.1024308"
+         x="26.568577"
+         y="30.537329" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect540"
+         width="1.0743535"
+         height="1.0743535"
+         x="26.582617"
+         y="31.874285" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect541"
+         width="1.0743535"
+         height="1.0743535"
+         x="22.613865"
+         y="33.197201" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect542"
+         width="1.0595504"
+         height="1.0595506"
+         x="21.298349"
+         y="33.204601" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect543"
+         width="1.0595504"
+         height="1.0595506"
+         x="23.944183"
+         y="33.204601" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect544"
+         width="1.0529425"
+         height="1.0529425"
+         x="25.270405"
+         y="33.207905" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect545"
+         width="1.1024308"
+         height="1.1024308"
+         x="26.568577"
+         y="33.183163" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect546"
+         width="1.1024308"
+         height="1.1024308"
+         x="21.276911"
+         y="34.506081" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect547"
+         width="1.0595504"
+         height="1.0595506"
+         x="22.621267"
+         y="34.527519" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect548"
+         width="1.0529425"
+         height="1.0529425"
+         x="23.947489"
+         y="34.530823" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect549"
+         width="1.0743535"
+         height="1.0743535"
+         x="25.259699"
+         y="34.520119" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect550"
+         width="1.0595504"
+         height="1.0595506"
+         x="26.590017"
+         y="34.527519" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect551"
+         width="1.1024308"
+         height="1.1024308"
+         x="22.599827"
+         y="37.151913" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect552"
+         width="1.0529425"
+         height="1.0529425"
+         x="22.624571"
+         y="35.853741" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect553"
+         width="1.0595504"
+         height="1.0595506"
+         x="21.298349"
+         y="37.173351" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect554"
+         width="1.0743535"
+         height="1.0743535"
+         x="21.290949"
+         y="35.843033" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect555"
+         width="1.1024308"
+         height="1.1024308"
+         x="23.922745"
+         y="35.828995" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect556"
+         width="1.0529425"
+         height="1.0529425"
+         x="21.301655"
+         y="38.499573" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect557"
+         width="1.0743535"
+         height="1.0743535"
+         x="26.582615"
+         y="35.843033" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect558"
+         width="1.1024308"
+         height="1.1024308"
+         x="23.922743"
+         y="39.797745" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect559"
+         width="1.0595504"
+         height="1.0595506"
+         x="23.944183"
+         y="37.173351" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect560"
+         width="1.0743535"
+         height="1.0743535"
+         x="23.936783"
+         y="38.488869" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect561"
+         width="1.0595504"
+         height="1.0595506"
+         x="25.267101"
+         y="38.496269" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect562"
+         width="1.0529425"
+         height="1.0529425"
+         x="25.270405"
+         y="37.176659" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect563"
+         width="1.0595504"
+         height="1.0595506"
+         x="25.267099"
+         y="35.850433" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect564"
+         width="1.1024308"
+         height="1.1024308"
+         x="26.568577"
+         y="37.151913" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect565"
+         width="1.0743535"
+         height="1.0743535"
+         x="26.582617"
+         y="38.488869" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect566"
+         width="1.0743535"
+         height="1.0743535"
+         x="22.613865"
+         y="39.811787" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect567"
+         width="1.0595504"
+         height="1.0595506"
+         x="21.298349"
+         y="39.819187" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect568"
+         width="1.0595504"
+         height="1.0595506"
+         x="22.621267"
+         y="38.496269" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.269974"
+         id="rect569"
+         width="1.0529425"
+         height="1.0529425"
+         x="25.270405"
+         y="39.822491" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect570"
+         width="1.1024308"
+         height="1.1024308"
+         x="26.568577"
+         y="39.797749" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect571"
+         width="1.1024308"
+         height="1.1024308"
+         x="21.276911"
+         y="41.120663" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect572"
+         width="1.0595504"
+         height="1.0595506"
+         x="22.621267"
+         y="41.142105" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect573"
+         width="1.0529425"
+         height="1.0529425"
+         x="23.947489"
+         y="41.145409" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect574"
+         width="1.0743535"
+         height="1.0743535"
+         x="25.259699"
+         y="41.134701" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect575"
+         width="1.0595504"
+         height="1.0595506"
+         x="26.590017"
+         y="41.142105" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect576"
+         width="1.1024308"
+         height="1.1024308"
+         x="14.662327"
+         y="35.828995" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect577"
+         width="1.0529425"
+         height="1.0529425"
+         x="16.009991"
+         y="35.853741" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect578"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683768"
+         y="37.173351" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect579"
+         width="1.0743535"
+         height="1.0743535"
+         x="15.999284"
+         y="37.165951" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect580"
+         width="1.1024308"
+         height="1.1024308"
+         x="17.308161"
+         y="35.828995" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect581"
+         width="1.0529425"
+         height="1.0529425"
+         x="14.687073"
+         y="38.499573" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect582"
+         width="1.0743535"
+         height="1.0743535"
+         x="19.968031"
+         y="35.843033" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect583"
+         width="1.1024308"
+         height="1.1024308"
+         x="15.985246"
+         y="38.474831" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect584"
+         width="1.0595504"
+         height="1.0595506"
+         x="17.329601"
+         y="37.173351" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect585"
+         width="1.0743535"
+         height="1.0743535"
+         x="17.322199"
+         y="38.488869" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect586"
+         width="1.0595504"
+         height="1.0595506"
+         x="18.652517"
+         y="38.496269" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect587"
+         width="1.0529425"
+         height="1.0529425"
+         x="18.655821"
+         y="37.176659" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect588"
+         width="1.0595504"
+         height="1.0595506"
+         x="18.652515"
+         y="35.850437" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect589"
+         width="1.1024308"
+         height="1.1024308"
+         x="19.953993"
+         y="37.151913" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect590"
+         width="1.0743535"
+         height="1.0743535"
+         x="19.968033"
+         y="38.488869" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect591"
+         width="1.0743535"
+         height="1.0743535"
+         x="15.999284"
+         y="39.811787" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect592"
+         width="1.0595504"
+         height="1.0595506"
+         x="14.683768"
+         y="39.819187" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect593"
+         width="1.0595504"
+         height="1.0595506"
+         x="17.329601"
+         y="39.819187" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect594"
+         width="1.0529425"
+         height="1.0529425"
+         x="18.655821"
+         y="39.822491" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect595"
+         width="1.1024308"
+         height="1.1024308"
+         x="19.953993"
+         y="39.797749" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.220486"
+         id="rect596"
+         width="1.1024308"
+         height="1.1024308"
+         x="14.662327"
+         y="41.120663" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect597"
+         width="1.0595504"
+         height="1.0595506"
+         x="16.006685"
+         y="41.142105" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.269974"
+         id="rect598"
+         width="1.0529425"
+         height="1.0529425"
+         x="17.332905"
+         y="41.145409" />
+      <rect
+         style="fill:#00ff00;stroke:#00ff00;stroke-width:0.248563"
+         id="rect599"
+         width="1.0743535"
+         height="1.0743535"
+         x="18.645115"
+         y="41.134701" />
+      <rect
+         style="fill:#008000;stroke:#008000;stroke-width:0.263366"
+         id="rect600"
+         width="1.0595504"
+         height="1.0595506"
+         x="19.975433"
+         y="41.142105" />
+    </g>
+    <g
+       id="g656">
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect601"
+         width="1.1024307"
+         height="1.1024308"
+         x="0.110243"
+         y="43.766495" />
+      <rect
+         style="fill:#edc9af;fill-opacity:1;stroke:#edc9af;stroke-width:0.220486;stroke-opacity:1"
+         id="rect602"
+         width="1.1024307"
+         height="1.1024308"
+         x="1.4331597"
+         y="43.766495" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use602" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use608"
+         transform="translate(-1.3229167,1.3229169)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect608"
+         width="1.1024307"
+         height="1.1024308"
+         x="2.7560763"
+         y="43.766495" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use609"
+         transform="translate(0,1.3229169)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect609"
+         width="1.1024307"
+         height="1.1024308"
+         x="2.7560763"
+         y="45.089413" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use610"
+         transform="translate(2.6458334,1.3229169)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect610"
+         width="1.1024307"
+         height="1.1024308"
+         x="4.0789933"
+         y="43.766495" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect611"
+         width="1.1024307"
+         height="1.1024308"
+         x="0.110243"
+         y="46.412327" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect612"
+         width="1.1024307"
+         height="1.1024308"
+         x="1.4331597"
+         y="46.412327" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use1"
+         transform="translate(1.3229167,2.6458339)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect603"
+         width="1.1024307"
+         height="1.1024308"
+         x="4.0789933"
+         y="46.412327" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use603"
+         transform="translate(-1.3229167,3.9687499)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect604"
+         width="1.1024307"
+         height="1.1024308"
+         x="1.4331597"
+         y="47.735245" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use604"
+         transform="translate(1.3229167,3.9687499)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use605"
+         transform="translate(3.9687501)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect605"
+         width="1.1024307"
+         height="1.1024308"
+         x="5.4019098"
+         y="45.089413" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use606"
+         transform="translate(3.9687501,2.6458339)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect606"
+         width="1.1024307"
+         height="1.1024308"
+         x="4.0789933"
+         y="47.735245" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect607"
+         width="1.1024307"
+         height="1.1024308"
+         x="5.4019098"
+         y="47.735245" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use607"
+         transform="translate(2.6458334,5.2916669)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use611"
+         transform="translate(3.9687501,5.2916669)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect613"
+         width="1.1024307"
+         height="1.1024308"
+         x="2.7560763"
+         y="49.058163" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use613"
+         transform="translate(0,5.2916669)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect614"
+         width="1.1024307"
+         height="1.1024308"
+         x="0.110243"
+         y="49.058163" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect615"
+         width="1.1024307"
+         height="1.1024308"
+         x="6.7248263"
+         y="43.766495" />
+      <rect
+         style="fill:#edc9af;fill-opacity:1;stroke:#edc9af;stroke-width:0.220486;stroke-opacity:1"
+         id="rect616"
+         width="1.1024307"
+         height="1.1024308"
+         x="8.0477438"
+         y="43.766495" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use616"
+         transform="translate(6.6145836)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use617"
+         transform="translate(5.2916669,1.3229169)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect617"
+         width="1.1024307"
+         height="1.1024308"
+         x="8.0477428"
+         y="45.089413" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use618"
+         transform="translate(7.9375002)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect618"
+         width="1.1024307"
+         height="1.1024308"
+         x="9.3706598"
+         y="45.089413" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use619"
+         transform="translate(9.2604167,1.3229169)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect619"
+         width="1.1024307"
+         height="1.1024308"
+         x="10.693577"
+         y="43.766495" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect620"
+         width="1.1024307"
+         height="1.1024308"
+         x="6.7248263"
+         y="46.412327" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect621"
+         width="1.1024307"
+         height="1.1024308"
+         x="8.0477438"
+         y="46.412327" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use621"
+         transform="translate(7.9375003,2.6458339)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect622"
+         width="1.1024307"
+         height="1.1024308"
+         x="10.693577"
+         y="46.412327" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use622"
+         transform="translate(5.2916669,3.9687499)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect623"
+         width="1.1024307"
+         height="1.1024308"
+         x="8.0477438"
+         y="47.735245" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use623"
+         transform="translate(7.9375003,3.9687499)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use624"
+         transform="translate(10.583334)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect624"
+         width="1.1024307"
+         height="1.1024308"
+         x="12.016492"
+         y="45.089413" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use625"
+         transform="translate(10.583334,2.6458339)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect625"
+         width="1.1024307"
+         height="1.1024308"
+         x="10.693577"
+         y="47.735245" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect626"
+         width="1.1024307"
+         height="1.1024308"
+         x="12.016492"
+         y="47.735245" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use626"
+         transform="translate(9.2604167,5.2916669)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use627"
+         transform="translate(10.583334,5.2916669)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect627"
+         width="1.1024307"
+         height="1.1024308"
+         x="9.3706598"
+         y="49.058163" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use628"
+         transform="translate(6.6145836,5.2916669)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect628"
+         width="1.1024307"
+         height="1.1024308"
+         x="6.7248263"
+         y="49.058163" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect629"
+         width="1.1024307"
+         height="1.1024308"
+         x="0.110243"
+         y="50.381077" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use630"
+         transform="translate(1.3229167,6.6145839)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use631"
+         transform="translate(-1.3229167,7.9374999)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect631"
+         width="1.1024307"
+         height="1.1024308"
+         x="1.4331597"
+         y="50.381077" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use632"
+         transform="translate(0,7.9374999)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect632"
+         width="1.1024307"
+         height="1.1024308"
+         x="2.7560763"
+         y="51.703995" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use633"
+         transform="translate(2.6458334,7.9374999)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect633"
+         width="1.1024307"
+         height="1.1024308"
+         x="4.0789933"
+         y="50.381077" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect634"
+         width="1.1024307"
+         height="1.1024308"
+         x="0.110243"
+         y="53.026913" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect635"
+         width="1.1024307"
+         height="1.1024308"
+         x="1.4331598"
+         y="53.026913" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use635"
+         transform="translate(1.3229167,9.2604167)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect636"
+         width="1.1024307"
+         height="1.1024308"
+         x="4.0789933"
+         y="53.026913" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use636"
+         transform="translate(-1.3229167,10.583334)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect637"
+         width="1.1024307"
+         height="1.1024308"
+         x="1.4331598"
+         y="54.349827" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use637"
+         transform="translate(1.3229167,10.583334)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use638"
+         transform="translate(3.9687501,6.6145839)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect638"
+         width="1.1024307"
+         height="1.1024308"
+         x="5.4019098"
+         y="51.703995" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use639"
+         transform="translate(3.9687501,9.2604167)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect639"
+         width="1.1024307"
+         height="1.1024308"
+         x="4.0789933"
+         y="54.349827" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect640"
+         width="1.1024307"
+         height="1.1024308"
+         x="5.4019098"
+         y="54.349827" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use640"
+         transform="translate(2.6458334,11.906251)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use641"
+         transform="translate(3.9687501,11.906251)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect641"
+         width="1.1024307"
+         height="1.1024308"
+         x="2.7560763"
+         y="55.672745" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use642"
+         transform="translate(0,11.906251)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect642"
+         width="1.1024307"
+         height="1.1024308"
+         x="0.110243"
+         y="55.672745" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect643"
+         width="1.1024307"
+         height="1.1024308"
+         x="6.7248263"
+         y="50.381077" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use644"
+         transform="translate(6.6145836,6.6145839)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use645"
+         transform="translate(5.2916669,7.9374999)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect645"
+         width="1.1024307"
+         height="1.1024308"
+         x="9.3706598"
+         y="50.381077" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use646"
+         transform="translate(6.6145836,7.9374999)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect646"
+         width="1.1024307"
+         height="1.1024308"
+         x="9.3706598"
+         y="51.703995" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use647"
+         transform="translate(9.2604167,7.9374999)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect647"
+         width="1.1024307"
+         height="1.1024308"
+         x="10.693577"
+         y="50.381077" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect648"
+         width="1.1024307"
+         height="1.1024308"
+         x="6.7248263"
+         y="53.026913" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect649"
+         width="1.1024307"
+         height="1.1024308"
+         x="8.0477438"
+         y="53.026913" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use649"
+         transform="translate(7.9375003,9.2604167)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect650"
+         width="1.1024307"
+         height="1.1024308"
+         x="10.693577"
+         y="53.026913" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use650"
+         transform="translate(5.2916669,10.583334)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect651"
+         width="1.1024307"
+         height="1.1024308"
+         x="8.0477438"
+         y="54.349827" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use651"
+         transform="translate(7.9375003,10.583334)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use652"
+         transform="translate(10.583334,6.6145839)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect652"
+         width="1.1024307"
+         height="1.1024308"
+         x="12.016492"
+         y="51.703995" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use653"
+         transform="translate(10.583334,9.2604167)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect653"
+         width="1.1024307"
+         height="1.1024308"
+         x="10.693577"
+         y="54.349827" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect654"
+         width="1.1024307"
+         height="1.1024308"
+         x="12.016492"
+         y="54.349827" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use654"
+         transform="translate(9.2604167,11.906251)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use655"
+         transform="translate(10.583334,11.906251)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect655"
+         width="1.1024307"
+         height="1.1024308"
+         x="9.3706598"
+         y="55.672745" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect602"
+         id="use656"
+         transform="translate(6.6145836,11.906251)" />
+      <rect
+         style="fill:#f6d7b0;fill-opacity:1;stroke:#f6d7b0;stroke-width:0.220486;stroke-opacity:1"
+         id="rect656"
+         width="1.1024307"
+         height="1.1024308"
+         x="6.7248263"
+         y="55.672745" />
+    </g>
+  </g>
+</svg>

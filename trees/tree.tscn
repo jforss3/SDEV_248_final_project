@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dau4cycc53e8r"]
+
+[ext_resource type="Script" uid="uid://dcijlb5j0ps1" path="res://trees/tree.gd" id="1_v02rt"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_v02rt"]
+resource_local_to_scene = true
+
+[node name="tree" type="StaticBody2D" unique_id=1230202903 groups=["trees"]]
+collision_mask = 15
+script = ExtResource("1_v02rt")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2112454676]
+hframes = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1106298862]
+shape = SubResource("CircleShape2D_v02rt")

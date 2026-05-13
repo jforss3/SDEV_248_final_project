@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://se7igifadv7v"]
+
+[ext_resource type="PackedScene" uid="uid://dau4cycc53e8r" path="res://trees/tree.tscn" id="1_a8gjv"]
+[ext_resource type="Script" uid="uid://cjwb6fm63ojik" path="res://trees/birch.gd" id="2_4sij1"]
+[ext_resource type="Texture2D" uid="uid://by2eie86dhq50" path="res://assets/plants/birch.png" id="2_o22e6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_o22e6"]
+resource_local_to_scene = true
+
+[node name="birch" unique_id=1230202903 instance=ExtResource("1_a8gjv")]
+script = ExtResource("2_4sij1")
+
+[node name="Sprite2D" parent="." index="0" unique_id=2112454676]
+texture = ExtResource("2_o22e6")
+frame = 2
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1106298862]
+shape = SubResource("CircleShape2D_o22e6")
+
+[node name="seed_spawn_points" type="Node" parent="." index="2" unique_id=954846244]
+
+[node name="Marker2D" type="Marker2D" parent="seed_spawn_points" index="0" unique_id=1966423416]
+position = Vector2(270, 0)
+
+[node name="Marker2D2" type="Marker2D" parent="seed_spawn_points" index="1" unique_id=2109797762]
+position = Vector2(200, -200)
+
+[node name="Marker2D3" type="Marker2D" parent="seed_spawn_points" index="2" unique_id=1363676711]
+position = Vector2(0, -270)
+
+[node name="Marker2D4" type="Marker2D" parent="seed_spawn_points" index="3" unique_id=1294415791]
+position = Vector2(-200, -200)
+
+[node name="Marker2D5" type="Marker2D" parent="seed_spawn_points" index="4" unique_id=44910687]
+position = Vector2(-270, 0)
+
+[node name="Marker2D6" type="Marker2D" parent="seed_spawn_points" index="5" unique_id=1501631319]
+position = Vector2(-200, 200)
+
+[node name="Marker2D7" type="Marker2D" parent="seed_spawn_points" index="6" unique_id=747941290]
+position = Vector2(0, 270)
+
+[node name="Marker2D8" type="Marker2D" parent="seed_spawn_points" index="7" unique_id=1751682156]
+position = Vector2(200, 200)

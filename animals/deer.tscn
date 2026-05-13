@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://op8lb07r4vi5"]
+
+[ext_resource type="Script" uid="uid://c3evdngsk0l6a" path="res://animals/deer.gd" id="1_5f44c"]
+[ext_resource type="Texture2D" uid="uid://ktcj2ru8gclo" path="res://assets/animals/deer.png" id="1_nhvp7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_thsdb"]
+size = Vector2(128, 143)
+
+[sub_resource type="Animation" id="Animation_5f44c"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:region_rect")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Rect2(44, 35, 120, 144)]
+}
+
+[sub_resource type="Animation" id="Animation_nhvp7"]
+resource_name = "die"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:region_rect")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Rect2(25, 408, 180, 146), Rect2(182, 408, 180, 146), Rect2(346, 408, 180, 146), Rect2(516, 408, 180, 146), Rect2(699, 408, 180, 146), Rect2(872, 408, 180, 146)]
+}
+
+[sub_resource type="Animation" id="Animation_lgw5c"]
+resource_name = "graze"
+length = 1.2
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:region_rect")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4, 0.8, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Rect2(36, 224, 140, 142), Rect2(204, 224, 140, 142), Rect2(375, 224, 140, 142), Rect2(552, 224, 140, 142)]
+}
+
+[sub_resource type="Animation" id="Animation_pi48r"]
+resource_name = "walk"
+length = 1.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:region_rect")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 0.8, 1, 1.2, 1.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Rect2(42, 35, 130, 144), Rect2(210, 35, 130, 144), Rect2(383, 35, 130, 144), Rect2(555, 35, 130, 144), Rect2(725, 35, 130, 144), Rect2(903, 35, 130, 144), Rect2(1074, 35, 130, 144), Rect2(1246, 35, 130, 144)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_lgw5c"]
+_data = {
+&"RESET": SubResource("Animation_5f44c"),
+&"die": SubResource("Animation_nhvp7"),
+&"graze": SubResource("Animation_lgw5c"),
+&"walk": SubResource("Animation_pi48r")
+}
+
+[node name="deer" type="CharacterBody2D" unique_id=1737201415]
+collision_layer = 4
+collision_mask = 15
+script = ExtResource("1_5f44c")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=495699295]
+texture = ExtResource("1_nhvp7")
+region_enabled = true
+region_rect = Rect2(44, 35, 120, 144)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1036382562]
+shape = SubResource("RectangleShape2D_thsdb")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=950388452]
+libraries/ = SubResource("AnimationLibrary_lgw5c")
+autoplay = &"walk"
+
+[node name="Timer" type="Timer" parent="." unique_id=42338218]
+wait_time = 30.0
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
